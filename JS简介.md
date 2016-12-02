@@ -1,0 +1,7 @@
+JavaScript是世界上最流行的脚本语言。
+简单地说，JavaScript是一种运行在浏览器中的解释型的编程语言。
+在Web世界里，只有JavaScript能跨平台、跨浏览器驱动网页，与用户交互。
+网景公司希望能在静态HTML页面上添加一些动态效果，于是叫Brendan Eich这哥们在两周之内设计出了JavaScript语言。
+为什么起名叫JavaScript？网景公司希望借Java的名气来推广，但事实上JavaScript除了语法上有点像Java，其他部分基本上没啥关系。
+ECMAScript是一种语言标准，而JavaScript是网景公司对ECMAScript标准的一种实现。
+最新版ECMAScript 6标准（简称ES6）已经在2015年6月正式发布了。
