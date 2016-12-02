@@ -1,4 +1,4 @@
-JavaScript是世界上最流行的脚本语言。
+JavaScript是世界上最流行的脚本语言。* 
 简单地说，JavaScript是一种运行在浏览器中的解释型的编程语言。
 在Web世界里，只有JavaScript能跨平台、跨浏览器驱动网页，与用户交互。
 网景公司希望能在静态HTML页面上添加一些动态效果，于是叫Brendan Eich这哥们在两周之内设计出了JavaScript语言。
