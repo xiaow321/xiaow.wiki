@@ -1,5 +1,6 @@
 所有jQuery方法都是由$开始的，通常称作为 美元符号，或者简称为bling。
 jQuery通过选择器来选择一个元素。
+相同类名可以用索引区分。
 你只需要用jQuery的.addClass()方法，就可以给元素加class了。
 .removeClass()方法。
 在没有document ready function以前，你的代码会在HTML没有渲染完成就执行，这样会产生bug。
