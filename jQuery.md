@@ -17,6 +17,6 @@ jQuery有一个appendTo()方法可以把选中的元素加到其他元素中。
 .parent()
 jQuery有一个方法叫children()，它允许你访问指定元素的子元素。
 jQuery 用CSS选择器来选取元素
- CSS选择器允许你按照索引顺序(从1开始)选择目标元素的所有子元素。.nth-child
+CSS选择器允许你按照索引顺序(从1开始)选择目标元素的所有子元素。.nth-child
 jQuery里的索引是从0开始的，也就是说：:odd 选择第2、4、6个元素，因为target#2(索引为1)，target#4(索引为3)，target6(索引为5)。
 even表示索引为偶数。
